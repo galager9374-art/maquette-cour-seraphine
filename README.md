@@ -1,2 +1,5 @@
-# maquette-cour-seraphine
-Maquette interactive, programme fictif
+# Cour Séraphine
+
+Maquette interactive. Programme fictif, démonstration.
+
+© OpenStreetMap contributors. IGN BD TOPO, BD ORTHO, licence ouverte Etalab.
