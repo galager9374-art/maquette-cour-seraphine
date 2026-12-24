@@ -232,7 +232,7 @@ function pret(k){if(cache[k]||!has(k))return Promise.resolve();return enc[k]||=(
 function creeOuvrier(){try{const w=new Worker(URL.createObjectURL(new Blob([`onmessage=e=>{const[k,s,t]=e.data,b=atob(s.trim()),n=b.length,u=new Uint8Array(n);for(let i=0;i<n;i++)u[i]=b.charCodeAt(i);postMessage([k,new Blob([u],{type:t})])}`])));w.att={};w.onmessage=m=>w.att[m.data[0]]?.[0](m.data[1]);w.onerror=()=>{for(const k in w.att)w.att[k][1]()};return w}catch(e){return null}}
 let nl=0;async function att(p){const t={};t.t=setTimeout(()=>{t.v=1;nl++;$("#ld").hidden=false},350);try{return await p}finally{clearTimeout(t.t);if(t.v){nl--;$("#ld").hidden=nl<=0}}}
 let view="ciel",busy=false,night=0,lot=null,cam={s:1,x:0,y:0};
-const STS={libre:"Disponible",option:"Option",reserve:"Réservé",vendu:"Vendu"},MQ0="",CLE=MQ0?"cour-seraphine-medicis":"cour-seraphine-1";
+const STS={libre:"Disponible",option:"Option",reserve:"Réservé",vendu:"Vendu"},MQ0="",CLE="cour-seraphine-1";
 const DEP=()=>({lots:Object.fromEntries(D.lots.map(l=>[l.id,{st:l.st,prix:l.prix}])),vues:{},prix:true,fin:{},opt:{},plus:0,dem:[
  {id:1,ex:1,nom:"Acquéreur exemple 1",mail:"acquereur1@exemple.fr",lot:"303",msg:"Nous aimerions visiter le T3 traversant, avec une place de parking.",date:"22 déc.",et:0},
  {id:2,ex:1,nom:"Acquéreur exemple 2",mail:"acquereur2@exemple.fr",lot:"403",msg:"Option posée, en attente de l'accord de la banque.",date:"20 déc.",et:2},
